@@ -1,9 +1,17 @@
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
   padding: 92px 50px 97px;
   font-size: 18px;
+}
+
+.header__menu {
+  padding-bottom: 1px;
 }
 
 .header__links-list {
@@ -31,6 +39,7 @@
 
 .header__logo-image {
   display: block;
+  height: 104px;
 }
 
 .address {
@@ -38,6 +47,7 @@
   flex-direction: column;
   align-items: flex-start;
   max-width: 265px;
+  padding-top: 1px;
   font-style: normal;
   line-height: 1.35;
 }
@@ -45,6 +55,15 @@
 .header__address {
   justify-self: end;
   max-width: 240px;
+}
+
+.header__link,
+.address a,
+.footer__menu-link,
+.lots__look-more-link {
+  text-decoration-thickness: 1px;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 4px;
 }
 
 .overlay {
@@ -105,10 +124,11 @@
 }
 
 .cover__description-text {
+  padding-top: 2px;
   font-size: 22px;
   line-height: 1.27;
   text-transform: uppercase;
-  word-spacing: 19px;
+  word-spacing: 18.5px;
 }
 
 .bet-button {
@@ -176,9 +196,12 @@
 .card__title {
   position: relative;
   font-size: 22px;
-  line-height: 1.2;
+  line-height: 1.185;
   text-transform: uppercase;
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 3px;
 }
 
 .card__text {
@@ -192,6 +215,7 @@
   margin: 30px 0 0 40px;
   font-size: 20px;
   text-decoration: underline;
+  text-underline-offset: 4.5px;
 }
 
 .about {
@@ -246,6 +270,10 @@
   font-size: 18px;
 }
 
+.footer__menu {
+  margin-top: 1px;
+}
+
 .footer__menu-list {
   list-style: none;
   text-align: center;
@@ -259,6 +287,7 @@
   display: flex;
   justify-self: end;
   gap: 48px;
+  margin-top: 1px;
   list-style: none;
 }
 
