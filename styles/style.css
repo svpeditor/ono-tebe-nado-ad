@@ -237,3 +237,37 @@
 .about__text p:first-child {
   max-width: 688px;
 }
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  margin-top: 180px;
+  padding: 0 50px 82px;
+  font-size: 18px;
+}
+
+.footer__menu-list {
+  list-style: none;
+  text-align: center;
+}
+
+.footer__menu-link_active {
+  text-decoration: none;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-self: end;
+  gap: 48px;
+  list-style: none;
+}
+
+.footer__social-link {
+  display: block;
+}
+
+.footer__social-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
